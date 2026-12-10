@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# The SQLite database is created on first run, so it is not committed
+*.db
+*.db-shm
+*.db-wal
+
+# IDE and user files
+.vs/
+.idea/
+*.user
+*.suo
+
+# Test results
+TestResults/
